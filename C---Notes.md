@@ -3,3 +3,4 @@ naming:
 * int: n***
 * member: m***
 * pointer: p***
+* const: Capitalize
